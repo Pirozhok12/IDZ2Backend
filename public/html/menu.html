@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+    
+
+    <button onclick="createRoom()" id="newGame">Create new game</button>
+    <div>Runing games:</div>
+    <div id="rooms"></div>
+    <p></p>
+    <div>WebSocket/SocketIO, гра в слова.<p>Користувачі підключаються до сервера, можуть створити свою гру або підключитися до наявної гри. 
+        </p><p>Гравець, який створив гру, за наявності мінімум одного партнера, може дати старт. 
+            </p><p>Сервер стежить за черговістю гравців, які пишуть слова таким чином, щоб кожне нове починалося на останню літеру попереднього і не було раніше використано в грі. 
+                </p><p>Гравець може відмовитися від своєї черги, тим самим вибуваючи з гри. 
+                    </p><p>Останній, хто залишився, є переможцем.
+                        </p><p>Перелік можливих назв міст зберігається в базі даних на сервері.
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/menu.js"></script>
+
+</body>
+</html>

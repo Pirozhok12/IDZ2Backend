@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Room</title>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<ul id="messages"></ul>
+
+<form>
+  <div></div>
+  <input id="m" autocomplete="off" />
+  <button id="btnSend" >Send</button>
+</form>
+
+
+<div class="controls">
+  <div id="usersField"></div>
+  <div id="hostField"></div>
+  <div id="userIdField"></div>
+  <div id="roomIdField"></div>
+  <button id="btnStart" onclick="pressdBtnStart()">You can start</button>
+  <button id="btnLose" onclick="pressdBtnLose()">You can skip and lose</button>
+</div>
+
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="https://code.jquery.com/jquery-1.11.1.js"></script>
+<script src="/js/room.js"></script>
+</body>
+</html>
