@@ -87,8 +87,7 @@ class Room {
 
     try {
       const [rows] = await pool.execute(
-        'SELECT 1 FROM cities WHERE name = ? LIMIT 1',
-        [w]
+        'SELECT 1 FROM cities WHERE name = ? LIMIT 1', [w]
       );
       if (rows.length === 0) return { ok: false, error: w + ' not in dictionary' };
     } catch (err) {
